@@ -1,12 +1,7 @@
 import { ImageResponse } from "next/og";
 
-// Replaces the default Next.js favicon with the brand mark — Hostinger
-// violet rounded square + white chat-square glyph — matching the
-// sidebar logo in `src/components/layout/sidebar.tsx`. Next.js renders
-// this at build time and auto-injects <link rel="icon"> into <head>.
-//
-// This route takes precedence over src/app/favicon.ico, which is the
-// Next.js default and can stay on disk harmlessly (or be removed).
+// Favicon: the Streamline Workflows mark on cream (brand guidelines §02),
+// matching the sidebar mark in `src/components/brand/streamline-mark.tsx`.
 
 export const runtime = "edge";
 export const size = { width: 32, height: 32 };
@@ -20,23 +15,18 @@ export default function Icon() {
           width: "100%",
           height: "100%",
           display: "flex",
-          alignItems: "center",
-          justifyContent: "center",
-          background: "#7c3aed", // primary (Hostinger-aligned purple)
-          borderRadius: 6,
+          background: "#EFEBE1",
         }}
       >
-        <svg
-          width="20"
-          height="20"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="#ffffff"
-          strokeWidth="2.5"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        >
-          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+        <svg width="32" height="32" viewBox="0 0 100 100">
+          <circle cx="18" cy="22" r="7" fill="#1E3B2C" />
+          <circle cx="44" cy="22" r="7" fill="#1E3B2C" />
+          <circle cx="70" cy="22" r="7" fill="#1E3B2C" />
+          <circle cx="18" cy="50" r="7" fill="#1E3B2C" />
+          <rect x="37" y="43" width="47" height="14" rx="7" fill="#C2410C" />
+          <circle cx="18" cy="78" r="7" fill="#1E3B2C" />
+          <circle cx="44" cy="78" r="7" fill="#1E3B2C" />
+          <circle cx="70" cy="78" r="7" fill="#1E3B2C" />
         </svg>
       </div>
     ),
