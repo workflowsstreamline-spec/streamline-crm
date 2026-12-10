@@ -229,6 +229,83 @@ html[data-theme="rose"] {
   --sidebar-ring: oklch(0.645 0.22 16);
 }
 
+/* Streamline Workflows brand (guidelines §04): forest primary, cream
+   ground, ember as punctuation only, sage only on forest. Square corners.
+   Light mode is the brand's home; dark mode sits on forest so sage stays
+   legal there. */
+html[data-theme="streamline"] {
+  --radius: 0rem;
+  --primary: #1E3B2C;
+  --primary-foreground: #EFEBE1;
+  --primary-hover: #2A4F3C;
+  --primary-soft: rgb(30 59 44 / 0.1);
+  --primary-soft-2: rgb(30 59 44 / 0.18);
+  --ring: #1E3B2C;
+  --chart-1: #1E3B2C;
+  --chart-2: #C2410C;
+  --sidebar-primary: #1E3B2C;
+  --sidebar-primary-foreground: #EFEBE1;
+  --sidebar-ring: #1E3B2C;
+}
+
+html[data-theme="streamline"][data-mode="light"] {
+  --background: #EFEBE1;
+  --foreground: #1A1A17;
+  --card: #F7F4EC;
+  --card-2: #FFFFFF;
+  --card-foreground: #1A1A17;
+  --popover: #FFFFFF;
+  --popover-foreground: #1A1A17;
+  --secondary: #E6E1D4;
+  --secondary-foreground: #1A1A17;
+  --muted: #E6E1D4;
+  --muted-foreground: #4A4A42;
+  --accent: #E6E1D4;
+  --accent-foreground: #1A1A17;
+  --border: #DED8CA;
+  --input: #DED8CA;
+  --sidebar: #F7F4EC;
+  --sidebar-foreground: #1A1A17;
+  --sidebar-accent: #E6E1D4;
+  --sidebar-accent-foreground: #1A1A17;
+  --sidebar-border: #DED8CA;
+}
+
+html[data-theme="streamline"][data-mode="dark"] {
+  --background: #12241B;
+  --foreground: #EFEBE1;
+  --card: #1E3B2C;
+  --card-2: #234533;
+  --card-foreground: #EFEBE1;
+  --popover: #1E3B2C;
+  --popover-foreground: #EFEBE1;
+  --secondary: #2A4F3C;
+  --secondary-foreground: #EFEBE1;
+  --muted: #2A4F3C;
+  --muted-foreground: #B8C9BD;
+  --accent: #2A4F3C;
+  --accent-foreground: #EFEBE1;
+  --border: #33594A;
+  --input: #33594A;
+  --sidebar: #172E22;
+  --sidebar-foreground: #EFEBE1;
+  --sidebar-accent: #2A4F3C;
+  --sidebar-accent-foreground: #EFEBE1;
+  --sidebar-border: #33594A;
+  --primary: #8FBF9F;
+  --primary-foreground: #12241B;
+  --primary-hover: #A3CDB1;
+  --primary-soft: rgb(143 191 159 / 0.14);
+  --primary-soft-2: rgb(143 191 159 / 0.24);
+  --ring: #8FBF9F;
+  --chart-1: #8FBF9F;
+  --sidebar-primary: #8FBF9F;
+  --sidebar-primary-foreground: #12241B;
+  --sidebar-ring: #8FBF9F;
+  --mark-node: #EFEBE1;
+  --mark-bar: #8FBF9F;
+}
+
 @layer base {
   * {
     @apply border-border outline-ring/50;
